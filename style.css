@@ -552,6 +552,7 @@ body {
 .apple-nav .navbar-nav > li:nth-child(12) .mega-menu .row > .col-md-4:nth-child(3) .dropdown-item {
   font-size: 1rem;
 }
+
 .apple-nav .navbar-nav {
   flex-wrap: wrap; /* lets links wrap on small screens */
 }
@@ -559,6 +560,7 @@ body {
 .apple-nav .navbar-nav > li > a {
   font-size: 0.9rem; /* slightly smaller on smaller screens */
 }
+
 img {
   max-width: 100%;
   height: auto;
@@ -592,52 +594,27 @@ img {
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 20px;
 }
-.footer {
-  padding: 40px 20px;
-  background: #f5f5f7;
-  color: #1d1d1f;
-}
-
-.footer-columns {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  gap: 20px;
-}
-
-.footer-column h4 {
-  font-size: 1rem;
+.footer-toggle {
+  position: relative;
   font-weight: 600;
-  margin-bottom: 10px;
+  font-size: 0.95rem;
+  border: none;
+  background: none;
+  padding: 12px 0;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
 }
 
-.footer-column ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
+.footer-toggle::after {
+  content: "+";              /* default state */
+  position: absolute;
+  right: 0;
+  font-size: 1.2rem;
+  line-height: 1;
+  transition: transform 0.3s ease;
 }
 
-.footer-column ul li {
-  margin-bottom: 8px;
-}
-
-.footer-column ul li a {
-  text-decoration: none;
-  color: #424245;
-  font-size: 0.9rem;
-}
-
-.footer-column ul li a:hover {
-  text-decoration: underline;
-}
-/* Small devices */
- @media (max-width: 576px) {
-  .footer {
-    padding: 30px 15px;
-  }
-  .footer-column h4 {
-    font-size: 0.9rem;
-  }
-  .footer-column ul li a {
-    font-size: 0.8rem;
-  }
+.footer-toggle[aria-expanded="true"]::after {
+  content: "–";              /* changes to minus when open */
 }
