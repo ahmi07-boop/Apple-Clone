@@ -90,8 +90,9 @@ body {
 }
 
 .nav-item.dropdown .dropdown-toggle::after {
-  display: none; /* remove caret */
-}
+ display: none;
+ } 
+
 .apple-footer-links a {
   color: #1d1d1f;
   text-decoration: none;
@@ -589,11 +590,7 @@ img {
     margin-bottom: 10px;
   }
 }
-.cards, .footer-columns {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 20px;
-}
+
 .footer-toggle {
   position: relative;
   font-weight: 600;
